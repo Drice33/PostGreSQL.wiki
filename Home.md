@@ -1,6 +1,11 @@
 # Projet PostGreSQL
 ## Installation de PostGreSQL graphique
 ### Installation de PostGreSQL
+D'abord, installons PGS(PostGreSQL) sur un linux Ubuntu 16.04.
+Dans le terminal de commande:
+**_image_**
+Ensuite, il suffit de rentrer les lignes de commande suivante:
+
 
 ### Installation de pgAdmin
 
