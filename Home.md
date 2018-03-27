@@ -1,7 +1,7 @@
 # Projet PostGreSQL
-## Installation de PostGreSQL graphique
-### Installation de PostGreSQL
-D'abord, installons PGS(PostGreSQL) sur un linux Debian 9.3.0. (4 Go de RAM avec 32 Go de stockage) avec GNOME.
+## Installation de MySQL et PhpMyAdmin graphique
+### Installation de MySQL
+D'abord, installons MySQL sur un linux Ubuntu 16.04 (4 Go de RAM avec 32 Go de stockage) avec GNOME.
 
 Dans le terminal de commande:
 
@@ -11,8 +11,7 @@ Ensuite, il suffit de rentrer les lignes de commande suivante:
 
 **_image_**
 
-### Installation de pgAdmin
-
+### Installation de PhpMyAdmin
 
 
 ## Création de l'application
