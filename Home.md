@@ -1,4 +1,9 @@
 # Projet PostGreSQL
+## Choix de l'ISO
+<p>Nous avons choisit l'installation d'une <a href="https://www.ubuntu.com/download/desktop">Ubuntu 16.04.4 LTS</a>
+ (4 Go de RAM, 32 Go de stockage).</p>
+<p>On retrouve l'ISO d'installation à l'adresse suivante:</p>
+
 ## Installation de MySQL et PhpMyAdmin graphique
 ### Installation MySQL
 ### Installation PhpMyAdmin
