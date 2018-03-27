@@ -1,7 +1,7 @@
 # Projet PostGreSQL
 ## Installation de MySQL et PhpMyAdmin graphique
-### Installation de MySQL
-### Installation de PhpMyAdmin
+### Installation MySQL
+### Installation PhpMyAdmin
 ## Création de l'application
 ### Sauvegarde de l'ensemble des bases de données présentes sur le serveur
 ### Restauration de la sauvegarde
