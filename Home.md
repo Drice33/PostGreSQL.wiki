@@ -4,10 +4,7 @@
  (4 Go de RAM, 32 Go de stockage).</p>
 
 ## Installation de MySQL et PhpMyAdmin graphique
-### Installation MySQL
-<a href="https://github.com/Drice33/PostGreSQL/wiki/Installation-MySQL"> Pour les explications suivantes </a>
-### Installation PhpMyAdmin
-<a href="https://github.com/Drice33/PostGreSQL/wiki/Installation-PhpMyAdmin"> Pour les explications suivantes </a>
+
 ## Création de l'application
 ### Sauvegarde de l'ensemble des bases de données présentes sur le serveur
 ### Restauration de la sauvegarde
