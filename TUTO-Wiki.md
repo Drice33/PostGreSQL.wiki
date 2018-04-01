@@ -6,7 +6,6 @@
 ## Installation de MySQL et PhpMyAdmin graphique
 
 
-
 ## Création de l'application
 ### Sauvegarde de l'ensemble des bases de données présentes sur le serveur
 ### Restauration de la sauvegarde
